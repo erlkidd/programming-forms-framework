@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="CommonModule.BAS_БиблиотекаПрограммныхФорм" id="cd6f4b5c-b484-433a-9b24-abef5ef7a280" configVersion="8e4c49dc22848b4705f8f46a8a8d8841e13c4175"/>
+		<Metadata name="CommonModule.BAS_БиблиотекаПрограммныхФорм.Module" id="cd6f4b5c-b484-433a-9b24-abef5ef7a280.0" configVersion="c9b667df3720c4d092783de97ae7ef7fbb00b53a"/>
+		<Metadata name="Configuration.БиблиотекаПрограммныхФормByBAS" id="76dde733-42b3-466c-873e-5ba671e875bc" configVersion="cd86eb5c1c3ac2c3a4b9be6dbf32ddf982d885c6"/>
+		<Metadata name="Language.Русский" id="eeae0407-0172-4633-a0e0-3363e83aad74" configVersion="b097c4f4814ad0b5efe2b271e95d1a394cefd1b1"/>
+		<Metadata name="Role.BAS_ОсновнаяРоль" id="1f5a64b8-b021-4d09-8569-6fb685196479" configVersion="8ee3eeb728ea58072a81b7d2ed63a7ecbe44da02"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
